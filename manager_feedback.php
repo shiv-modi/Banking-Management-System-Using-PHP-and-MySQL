@@ -226,7 +226,7 @@ dl, ol, ul {
         <td><?php echo $row['name'] ?></td>
         <td><?php echo $row['accountno'] ?></td>
         <td><?php echo $row['phonenumber'] ?></td>
-        <td><?php echo $row['message'] ?></td>
+        <td><?php echo htmlspecialchars($row['message'], ENT_QUOTES, 'UTF-8') ?></td>
         <td>
           <a href="manager_feedback.php?delete=<?php echo $row['feedbackid'] ?>" class='btn btn-danger btn-sm' data-toggle='tooltip' title="Delete this Message">Delete</a>
         </td>
